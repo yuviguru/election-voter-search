@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Voter Search",
+    "slug": "voter-search",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*",
+      "assets/voters.db",
+      "assets/images.db"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.keenandken.votersearch"
+    },
+    "android": {
+      "package": "com.keenandken.votersearch",
+      "versionCode": 2
+    },
+    "plugins": [
+      [
+        "expo-sqlite",
+        {
+          "enableFTS": true
+        }
+      ],
+      [
+        "expo-asset",
+        {
+          "assets": [
+            "./assets/voters.db",
+            "./assets/images.db"
+          ]
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "58ba7e7f-7f3e-4763-aa82-9b5e86fdf3f1"
+      }
+    },
+    "owner": "yuviguru"
+  }
+}

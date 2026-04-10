@@ -1,0 +1,24 @@
+{
+  "name": "voter-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build-db": "tsx src/build-db.ts",
+    "verify-db": "tsx src/verify-db.ts",
+    "extract-images": "python3 src/extract_images.py",
+    "build-images-db": "tsx src/build-images-db.ts",
+    "make-placeholder-db": "tsx src/make-placeholder-db.ts",
+    "build-bundle": "tsx src/build-bundle.ts",
+    "build-all": "npm run build-db && npm run extract-images && npm run build-images-db"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.7.4",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2"
+  }
+}
